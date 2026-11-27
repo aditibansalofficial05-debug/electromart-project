@@ -1,0 +1,12 @@
+# Dependencies
+node_modules/
+
+# Environment variables (keeps your secrets private)
+.env
+
+# Frontend build outputs
+dist/
+build/
+
+# macOS system files
+.DS_Store
